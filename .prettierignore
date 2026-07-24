@@ -1,0 +1,11 @@
+# Ignore artifacts:
+node_modules/
+build/
+dist/
+out/
+
+coverage/
+reporter/
+
+.bak/
+.tmp/

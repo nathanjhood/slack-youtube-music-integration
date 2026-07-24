@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "YT Music -> Slack Status",
+  "version": "0.1.0",
+  "description": "Updates Slack status from currently playing YouTube Music track",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://music.youtube.com/*",
+    "http://127.0.0.1:3939/*",
+    "http://localhost:3939/*"
+  ],
+  "action": {
+    "default_title": "YT Music Slack Status"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://music.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

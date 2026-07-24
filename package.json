@@ -1,0 +1,73 @@
+{
+  "name": "slack-youtube-music-integration",
+  "version": "0.0.1",
+  "private": true,
+  "license": "UNLICENSED",
+  "bin": "./dist/www.js",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.cts",
+  "exports": {
+    "require": {
+      "types": "./dist/index.d.cts",
+      "default": "./dist/index.cjs"
+    },
+    "import": {
+      "types": "./dist/index.d.mts",
+      "default": "./dist/index.mjs"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "prepare": "pkgroll",
+    "start": "node dist/www.js",
+    "dev": "tsx src/www.ts",
+    "build": "pkgroll",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "validate": "pnpm typecheck && pnpm lint && pnpm format:check && pnpm build"
+  },
+  "keywords": [],
+  "dependencies": {
+    "express": "^5.2.1",
+    "pkgroll": "^2.27.0"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "19.8.1",
+    "@commitlint/config-conventional": "20.3.0",
+    "@commitlint/config-pnpm-scopes": "20.1.0",
+    "@commitlint/cz-commitlint": "20.3.0",
+    "@eslint/css": "^0.14.1",
+    "@eslint/js": "^9.39.2",
+    "@eslint/json": "^0.14.0",
+    "@eslint/markdown": "^7.5.1",
+    "@html-eslint/eslint-plugin": "^0.52.1",
+    "@html-eslint/parser": "^0.54.0",
+    "@ianvs/prettier-plugin-sort-imports": "^4.7.1",
+    "@stylistic/eslint-plugin": "^5.7.1",
+    "@types/express": "^5.0.6",
+    "@types/http-errors": "^2.0.5",
+    "@types/morgan": "^1.9.10",
+    "@types/node": "^25.0.2",
+    "chrome-types": "^0.1.425",
+    "commitizen": "4.3.1",
+    "commitlint": "19.8.1",
+    "eslint": "^9.39.2",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.6",
+    "eslint-plugin-yaml": "^1.1.3",
+    "globals": "^17.6.0",
+    "git-cz": "^4.9.0",
+    "http-errors": "^2.0.1",
+    "husky": "^9.1.7",
+    "lint-staged": "^16.2.7",
+    "morgan": "^1.10.1",
+    "prettier": "^3.7.4",
+    "rimraf": "^6.1.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.49.0"
+  }
+}
